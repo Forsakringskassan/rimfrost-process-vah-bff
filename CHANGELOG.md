@@ -2,6 +2,12 @@
 
 Changelog of rimfrost-process-vah-bff.
 
+## 0.2.1 (2026-12-30)
+
+### Bug Fixes
+
+-  bump rimfrost-framework-bff to 0.1.0 ([81503](https://github.com/Forsakringskassan/rimfrost-process-vah-bff/commit/815035ac5d2451e) Ulf Slunga)  
+
 ## 0.2.0 (2026-12-29)
 
 ### Features
