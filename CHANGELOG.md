@@ -2,6 +2,24 @@
 
 Changelog of rimfrost-process-vah-bff.
 
+## 0.2.0 (2026-12-29)
+
+### Features
+
+-  lägg till settings.xml för GitHub Packages-autentisering ([390ce](https://github.com/Forsakringskassan/rimfrost-process-vah-bff/commit/390ceea4620d845) Ulf Slunga)  
+-  lägg till dep-check workflow för interna beroenden ([71cf5](https://github.com/Forsakringskassan/rimfrost-process-vah-bff/commit/71cf5295cde8435) Ulf Slunga)  
+
+### Bug Fixes
+
+-  **deps**  update dependency se.fk.rimfrost.framework.bff:rimfrost-framework-bff to v0.0.5 ([694be](https://github.com/Forsakringskassan/rimfrost-process-vah-bff/commit/694be32db07e631) renovate[bot])  
+
+### Dependency updates
+
+- update dependency org.wiremock:wiremock to v3.13.3 ([ea861](https://github.com/Forsakringskassan/rimfrost-process-vah-bff/commit/ea861dfbb222c33) renovate[bot])  
+- update forsakringskassan/.github digest to 28e041c ([7b36c](https://github.com/Forsakringskassan/rimfrost-process-vah-bff/commit/7b36ca948c07ffe) renovate[bot])  
+- update forsakringskassan/.github digest to 1c8b290 ([38f5a](https://github.com/Forsakringskassan/rimfrost-process-vah-bff/commit/38f5a2f4948efb9) renovate[bot])  
+## rimfrost-1_3 (2026-11-19)
+
 ## 0.1.1 (2026-11-19)
 
 ### Bug Fixes
